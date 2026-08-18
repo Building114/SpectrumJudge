@@ -1,0 +1,82 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net481</TargetFramework>
+    <AssemblyName>SpectrumJudge</AssemblyName>
+    <RootNamespace>SpectrumJudge</RootNamespace>
+    <AdofaiManagedDir Condition="'$(AdofaiManagedDir)' == ''">$(ADOFAI_MANAGED_DIR)</AdofaiManagedDir>
+    <UmmManagedDir Condition="'$(UmmManagedDir)' == ''">$(ADOFAI_UMM_MANAGED_DIR)</UmmManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SpectrumJudge.Core\SpectrumJudge.Core.csproj">
+      <Private>true</Private>
+    </ProjectReference>
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(AdofaiManagedDir)' != ''">
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(AdofaiManagedDir)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RDTools">
+      <HintPath>$(AdofaiManagedDir)\RDTools.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(AdofaiManagedDir)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(AdofaiManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(AdofaiManagedDir)\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(AdofaiManagedDir)\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(AdofaiManagedDir)\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(AdofaiManagedDir)\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(UmmManagedDir)' != ''">
+    <Reference Include="UnityModManager">
+      <HintPath>$(UmmManagedDir)\UnityModManager.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(UmmManagedDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="ValidateGameReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="'$(AdofaiManagedDir)' == ''"
+      Text="AdofaiManagedDir is empty. Use scripts\build-deploy.ps1." />
+    <Error Condition="!Exists('$(AdofaiManagedDir)\Assembly-CSharp.dll')"
+      Text="Assembly-CSharp.dll was not found under: $(AdofaiManagedDir)" />
+    <Error Condition="!Exists('$(AdofaiManagedDir)\RDTools.dll')"
+      Text="RDTools.dll was not found under: $(AdofaiManagedDir)" />
+    <Error Condition="!Exists('$(AdofaiManagedDir)\UnityEngine.UI.dll')"
+      Text="UnityEngine.UI.dll was not found under: $(AdofaiManagedDir)" />
+    <Error Condition="!Exists('$(AdofaiManagedDir)\UnityEngine.TextRenderingModule.dll')"
+      Text="UnityEngine.TextRenderingModule.dll was not found under: $(AdofaiManagedDir)" />
+    <Error Condition="!Exists('$(AdofaiManagedDir)\UnityEngine.UIModule.dll')"
+      Text="UnityEngine.UIModule.dll was not found under: $(AdofaiManagedDir)" />
+    <Error Condition="'$(UmmManagedDir)' == ''"
+      Text="UmmManagedDir is empty. Use scripts\build-deploy.ps1." />
+    <Error Condition="!Exists('$(UmmManagedDir)\UnityModManager.dll')"
+      Text="UnityModManager.dll was not found under: $(UmmManagedDir)" />
+    <Error Condition="!Exists('$(UmmManagedDir)\0Harmony.dll')"
+      Text="0Harmony.dll was not found under: $(UmmManagedDir)" />
+  </Target>
+</Project>

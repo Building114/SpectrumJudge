@@ -1,0 +1,84 @@
+# Build outputs trashhhhhhhh
+**/bin/
+**/obj/
+out/
+dist/
+artifacts/
+publish/
+*.pdb
+
+# VS / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Local machine build configuration
+scripts/build.local.ps1
+scripts/build.local.json
+Directory.Build.local.props
+Directory.Build.local.targets
+*.local.props
+*.local.targets
+.env
+.env.*
+!.env.example
+
+# Local game / UMM dependency folders
+lib/
+libs/
+deps/
+dependencies/
+references/
+reference/
+Managed/
+UnityModManager/
+0Harmony/
+*.dll
+
+# SpectrumJudge local runtime/user data
+local.sjudge.json
+*.recovery.sjudge.json
+*.autosave.sjudge.json
+*.backup.sjudge.json
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+
+# Logs, temporary and backup files
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+*~
+~$*
+
+# Package outputs
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor swap files
+*.swp
+*.swo

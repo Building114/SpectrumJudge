@@ -1,0 +1,10 @@
+{
+  "Id": "SpectrumJudge",
+  "DisplayName": "SpectrumJudge",
+  "Author": "SpectrumJudge contributors",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.27.0",
+  "Requirements": [],
+  "AssemblyName": "SpectrumJudge.dll",
+  "EntryMethod": "SpectrumJudge.Main.Load"
+}

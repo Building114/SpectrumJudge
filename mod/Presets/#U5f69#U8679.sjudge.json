@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "profileId": "builtin-rainbow-v1",
+  "name": "彩虹",
+  "rules": [
+    {
+      "id": "rainbow-base",
+      "name": "流动彩虹",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": -60,
+      "maximum": 60,
+      "includeMinimum": true,
+      "includeMaximum": true,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": false,
+      "text": null,
+      "colorSet": true,
+      "color": "rainbow(angle,-60,60,0.20,1.0)"
+    },
+    {
+      "id": "rainbow-center",
+      "name": "Center",
+      "enabled": true,
+      "priority": 100,
+      "unit": "angle",
+      "minimum": 0,
+      "maximum": 0,
+      "includeMinimum": true,
+      "includeMaximum": true,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "正中！！",
+      "colorSet": true,
+      "color": "#F4FFFF"
+    }
+  ],
+  "counters": [],
+  "resultsTemplate": "",
+  "restriction": {
+    "enabled": false,
+    "mode": "range",
+    "unit": "angle",
+    "minimum": -3.0,
+    "maximum": 3.0,
+    "includeMinimum": true,
+    "includeMaximum": true,
+    "matchRoundingEnabled": false,
+    "matchRoundingDigits": 0,
+    "matchRoundingMode": "AwayFromZero",
+    "ruleIds": [],
+    "ruleMatch": "primary"
+  }
+}

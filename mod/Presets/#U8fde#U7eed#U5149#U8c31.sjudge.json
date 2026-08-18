@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "profileId": "builtin-continuous-spectrum-v1",
+  "name": "连续光谱",
+  "rules": [
+    {
+      "id": "continuous-spectrum-base",
+      "name": "连续光谱",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": -60,
+      "maximum": 60,
+      "includeMinimum": true,
+      "includeMaximum": true,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": false,
+      "text": null,
+      "colorSet": true,
+      "color": "spectrum(angle,-60,60,1.0)"
+    },
+    {
+      "id": "continuous-spectrum-center",
+      "name": "Center",
+      "enabled": true,
+      "priority": 100,
+      "unit": "angle",
+      "minimum": 0,
+      "maximum": 0,
+      "includeMinimum": true,
+      "includeMaximum": true,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "正中！！",
+      "colorSet": true,
+      "color": "#F4FFFF"
+    }
+  ],
+  "counters": [],
+  "resultsTemplate": "",
+  "restriction": {
+    "enabled": false,
+    "mode": "range",
+    "unit": "angle",
+    "minimum": -3.0,
+    "maximum": 3.0,
+    "includeMinimum": true,
+    "includeMaximum": true,
+    "matchRoundingEnabled": false,
+    "matchRoundingDigits": 0,
+    "matchRoundingMode": "AwayFromZero",
+    "ruleIds": [],
+    "ruleMatch": "primary"
+  }
+}

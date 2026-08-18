@@ -1,0 +1,25 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.11925.98 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpectrumJudge.Core", "src\SpectrumJudge.Core\SpectrumJudge.Core.csproj", "{36BFD936-3E26-48CC-90FA-D8A64392212A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpectrumJudge.Loader.UMM", "src\SpectrumJudge.Loader.UMM\SpectrumJudge.Loader.UMM.csproj", "{EA855590-2767-4CAA-BC7E-BA1BE8CC3112}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36BFD936-3E26-48CC-90FA-D8A64392212A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36BFD936-3E26-48CC-90FA-D8A64392212A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA855590-2767-4CAA-BC7E-BA1BE8CC3112}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA855590-2767-4CAA-BC7E-BA1BE8CC3112}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {41F7EBA1-562C-49DF-97C6-BC9DE98A5D37}
+	EndGlobalSection
+EndGlobal

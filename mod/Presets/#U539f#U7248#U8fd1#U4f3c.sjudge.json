@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 2,
+  "profileId": "builtin-original-approx-v1",
+  "name": "贴近原版",
+  "rules": [
+    {
+      "id": "original-too-early",
+      "name": "TooEarly",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": -360.0,
+      "maximum": -60.0,
+      "includeMinimum": true,
+      "includeMaximum": false,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "{vanilla}",
+      "colorSet": true,
+      "color": "#FF0000"
+    },
+    {
+      "id": "original-early",
+      "name": "Early",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": -60.0,
+      "maximum": -45.0,
+      "includeMinimum": true,
+      "includeMaximum": false,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "{vanilla}",
+      "colorSet": true,
+      "color": "#FF6F4D"
+    },
+    {
+      "id": "original-eperfect",
+      "name": "EPerfect",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": -45.0,
+      "maximum": -30.0,
+      "includeMinimum": true,
+      "includeMaximum": false,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "{vanilla}",
+      "colorSet": true,
+      "color": "#FCFF4D"
+    },
+    {
+      "id": "original-perfect",
+      "name": "Perfect",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": -30.0,
+      "maximum": 30.0,
+      "includeMinimum": true,
+      "includeMaximum": true,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "{vanilla}",
+      "colorSet": true,
+      "color": "#5FFF4E"
+    },
+    {
+      "id": "original-lperfect",
+      "name": "LPerfect",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": 30.0,
+      "maximum": 45.0,
+      "includeMinimum": false,
+      "includeMaximum": true,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "{vanilla}",
+      "colorSet": true,
+      "color": "#FCFF4D"
+    },
+    {
+      "id": "original-late",
+      "name": "Late",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": 45.0,
+      "maximum": 60.0,
+      "includeMinimum": false,
+      "includeMaximum": true,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "{vanilla}",
+      "colorSet": true,
+      "color": "#FF6F4D"
+    },
+    {
+      "id": "original-too-late",
+      "name": "TooLate",
+      "enabled": true,
+      "priority": 0,
+      "unit": "angle",
+      "minimum": 60.0,
+      "maximum": 360.0,
+      "includeMinimum": false,
+      "includeMaximum": true,
+      "matchRoundingEnabled": false,
+      "matchRoundingDigits": 0,
+      "matchRoundingMode": "AwayFromZero",
+      "textSet": true,
+      "text": "{vanilla}",
+      "colorSet": true,
+      "color": "#FF0000"
+    }
+  ],
+  "counters": [
+    {
+      "id": "vanilla-too-early",
+      "name": "Early!!",
+      "ruleIds": [
+        "original-too-early"
+      ],
+      "primaryOnly": true
+    },
+    {
+      "id": "vanilla-early",
+      "name": "Early!",
+      "ruleIds": [
+        "original-early"
+      ],
+      "primaryOnly": true
+    },
+    {
+      "id": "vanilla-eperfect",
+      "name": "EPerfect!",
+      "ruleIds": [
+        "original-eperfect"
+      ],
+      "primaryOnly": true
+    },
+    {
+      "id": "vanilla-perfect",
+      "name": "Perfect!",
+      "ruleIds": [
+        "original-perfect"
+      ],
+      "primaryOnly": true
+    },
+    {
+      "id": "vanilla-lperfect",
+      "name": "LPerfect!",
+      "ruleIds": [
+        "original-lperfect"
+      ],
+      "primaryOnly": true
+    },
+    {
+      "id": "vanilla-late",
+      "name": "Late!",
+      "ruleIds": [
+        "original-late"
+      ],
+      "primaryOnly": true
+    },
+    {
+      "id": "vanilla-too-late",
+      "name": "Late!!",
+      "ruleIds": [
+        "original-too-late"
+      ],
+      "primaryOnly": true
+    }
+  ],
+  "resultsTemplate": "",
+  "restriction": {
+    "enabled": false,
+    "mode": "range",
+    "unit": "angle",
+    "minimum": -3.0,
+    "maximum": 3.0,
+    "includeMinimum": true,
+    "includeMaximum": true,
+    "matchRoundingEnabled": false,
+    "matchRoundingDigits": 0,
+    "matchRoundingMode": "AwayFromZero",
+    "ruleIds": [],
+    "ruleMatch": "primary"
+  }
+}
